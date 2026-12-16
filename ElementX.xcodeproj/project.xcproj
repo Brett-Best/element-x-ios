@@ -180,9 +180,9 @@
       },
     }, {
       "kind": "remote",
-      "repository": "https://github.com/pointfreeco/swift-snapshot-testing",
+      "repository": "https://github.com/Brett-Best/swift-snapshot-testing",
       "version": {
-        "version": "1.19.7",
+        "revision": "a520eac5cd8259b60587f6a7c8943e72fed4c8e3",
       },
     }, {
       "kind": "remote",

@@ -13,7 +13,7 @@ let package = Package(
         // .package(path: "../../compound-design-tokens"),
         .package(url: "https://github.com/siteline/SwiftUI-Introspect", exact: "27.2.0"),
         .package(url: "https://github.com/SFSafeSymbols/SFSafeSymbols", exact: "7.0.0"),
-        .package(url: "https://github.com/pointfreeco/swift-snapshot-testing", exact: "1.19.7")
+        .package(url: "https://github.com/Brett-Best/swift-snapshot-testing", revision: "a520eac5cd8259b60587f6a7c8943e72fed4c8e3")
     ],
     targets: [
         .target(

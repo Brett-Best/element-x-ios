@@ -157,8 +157,8 @@ packages:
     url: https://github.com/getsentry/sentry-apple-binaries
     exactVersion: 9.36.1
   SnapshotTesting:
-    url: https://github.com/pointfreeco/swift-snapshot-testing
-    exactVersion: 1.19.7
+    url: https://github.com/Brett-Best/swift-snapshot-testing
+    revision: a520eac5cd8259b60587f6a7c8943e72fed4c8e3
   SwiftFlow:
     url: https://github.com/tevelee/SwiftUI-Flow.git
     exactVersion: 3.5.5

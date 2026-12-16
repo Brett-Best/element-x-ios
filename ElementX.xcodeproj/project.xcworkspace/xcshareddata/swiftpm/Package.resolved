@@ -291,10 +291,9 @@
     {
       "identity" : "swift-snapshot-testing",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/pointfreeco/swift-snapshot-testing",
+      "location" : "https://github.com/Brett-Best/swift-snapshot-testing",
       "state" : {
-        "revision" : "1488390b0735e726564b948bf08b384398bdab5c",
-        "version" : "1.19.7"
+        "revision" : "a520eac5cd8259b60587f6a7c8943e72fed4c8e3"
       }
     },
     {
